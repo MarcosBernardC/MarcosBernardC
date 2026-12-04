@@ -2,52 +2,75 @@
 
 # `MarcosBernardC`
 
-### ELECTRONIC ENGINEER | EMBEDDED SYSTEMS | INSTRUMENTATION
+### ELECTRONIC ENGINEER · EMBEDDED SYSTEMS · INSTRUMENTATION
 
 **Engineering hardware. Building software. Exploring intelligence.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-MarcosBernardC-181717?style=for-the-badge&logo=github)](https://github.com/MarcosBernardC)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00D9A6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marcosbernardc.github.io/portafolio2026/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-00D9A6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marcosbernardc.github.io/portafolio2026/)
 
 </div>
 
 ---
 
-```text
-┌──[ MARCOS@ENGINEERING-LAB ]
-│
-├── DISCIPLINE    Electronic Engineering
-├── SPECIALTY     Embedded Systems & Instrumentation
-├── MAIN LANGUAGE C
-├── HARDWARE      PIC / dsPIC / ESP32
-├── FOCUS         Sensors / Measurement / Automation
-├── INTEREST      AI / Intelligent Systems
-├── ENVIRONMENT   Arch Linux / Hyprland
-└── EDITOR        Neovim
-```
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### `01 / DISCIPLINE`
+
+Electronic Engineering
+
+### `02 / SPECIALIZATION`
+
+Embedded Systems & Instrumentation
+
+### `03 / MAIN LANGUAGE`
+
+C / Embedded C
+
+</td>
+<td width="50%" valign="top">
+
+### `04 / HARDWARE`
+
+PIC · dsPIC · ESP32
+
+### `05 / INTERESTS`
+
+IoT · AI · Intelligent Systems
+
+### `06 / ENVIRONMENT`
+
+Arch Linux · Hyprland · Neovim
+
+</td>
+</tr>
+</table>
 
 ## `01. / ABOUT ME`
 
-Electronic Engineer passionate about hardware, low-level programming, instrumentation and intelligent systems.
+Electronic Engineer focused on embedded systems, low-level programming, electronic instrumentation and intelligent engineering solutions.
 
-My main focus is embedded systems and microcontroller programming, particularly Microchip PIC and dsPIC architectures using C.
+My main area of interest is microcontroller development, particularly Microchip PIC and dsPIC architectures using C.
 
-I'm interested in developing solutions that connect electronics, software and physical-world data acquisition through sensors, measurement systems and automation.
+I enjoy connecting hardware and software through sensors, signal acquisition, measurement systems and automation.
 
-**Areas of interest:**
+**Areas of interest**
 
 - Embedded systems and firmware development.
 - Microcontroller programming and electronics.
 - Instrumentation, sensors and measurement systems.
 - Signal acquisition and conditioning.
 - PCB design and automation.
-- IoT architectures and intelligent monitoring systems.
-- Artificial Intelligence and its applications in engineering.
-- Linux environments and developer tooling.
+- IoT architectures and intelligent monitoring.
+- Artificial Intelligence and engineering applications.
 
-## `02. / PROGRAMMING LANGUAGES`
+## `02. / TECHNOLOGY STACK`
 
 <div align="center">
+
+### PROGRAMMING LANGUAGES
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -56,53 +79,91 @@ I'm interested in developing solutions that connect electronics, software and ph
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-</div>
+### EMBEDDED HARDWARE
 
-## `03. / EMBEDDED SYSTEMS & HARDWARE`
-
-**MICROCONTROLLERS**
-
-![PIC](https://img.shields.io/badge/Microchip-PIC_8%2F16--bit-005A9C?style=flat-square)
+![Microchip PIC](https://img.shields.io/badge/Microchip-PIC_8%2F16--bit-005A9C?style=flat-square)
 ![dsPIC](https://img.shields.io/badge/Microchip-dsPIC-005A9C?style=flat-square)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 
-**MICROCHIP DEVELOPMENT**
+### DEVELOPMENT TOOLS
 
 ![XC8](https://img.shields.io/badge/Compiler-XC8-005A9C?style=flat-square)
 ![XC16](https://img.shields.io/badge/Compiler-XC16-005A9C?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
 
-**ENGINEERING & INSTRUMENTATION**
+</div>
 
-- Embedded firmware development.
-- Sensors and measurement systems.
-- Signal acquisition and conditioning.
+## `03. / ENGINEERING & INSTRUMENTATION`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**EMBEDDED SYSTEMS**
+
+- Firmware development.
+- PIC and dsPIC architectures.
+- Peripheral configuration.
+- Hardware/software integration.
+- Microcontroller applications.
+
+</td>
+<td width="50%" valign="top">
+
+**INSTRUMENTATION**
+
+- Sensors and measurement.
+- Signal acquisition.
+- Signal conditioning.
 - Electronic instrumentation.
-- Electronics and PCB development.
-- Automation and IoT systems.
+- Automation and monitoring.
 
-## `04. / ARTIFICIAL INTELLIGENCE`
+</td>
+</tr>
+</table>
 
-Exploring the intersection between Artificial Intelligence, electronics and intelligent engineering systems.
+## `04. / FEATURED PROJECTS`
 
-**INTERESTS**
+### `01 — DIGITAL OSCILLOSCOPE`
 
-- AI-assisted engineering solutions.
+An interactive oscilloscope simulator developed with vanilla JavaScript and HTML Canvas.
+
+**Implemented features**
+
+- Sine, square, triangle and sawtooth signals.
+- Adjustable frequency and amplitude.
+- Independent timebase.
+- Edge triggering with adjustable level and slope.
+- Auto and Free Run modes.
+
+[![Source Code](https://img.shields.io/badge/EXPLORE-SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/MarcosBernardC/MarcosBernardC/tree/main/web)
+
+<sub>HTML · CSS · JavaScript · Canvas API</sub>
+
+---
+
+## `05. / ARTIFICIAL INTELLIGENCE`
+
+Exploring the intersection between AI, electronics and intelligent engineering systems.
+
+**Research interests**
+
+- AI-assisted engineering.
 - Intelligent monitoring and data analysis.
 - Sensor-based data acquisition.
 - Machine learning applications.
-- Integration of AI with embedded and IoT systems.
+- AI integration with embedded and IoT systems.
 
-**AI TOOLS**
+**AI TOOLKIT**
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)
 ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square)
 
-## `05. / LINUX ENVIRONMENT`
-
-My development environment is built around customization, efficiency and open-source tools.
+## `06. / DEVELOPMENT ENVIRONMENT`
 
 <div align="center">
 
@@ -113,90 +174,63 @@ My development environment is built around customization, efficiency and open-so
 
 </div>
 
-**WORKFLOW**
+```yaml
+operating_system: Arch Linux
+window_manager: Hyprland
+terminal: Kitty
+editor: Neovim
+shell: Bash / Fish
+version_control: Git
+```
 
-- Operating System: Arch Linux
-- Window Manager: Hyprland
-- Terminal Emulator: Kitty
-- Editor: Neovim
-- Shell scripting: Bash / Fish
-- Version Control: Git & GitHub
-
-## `06. / DEVELOPMENT FOCUS`
+## `07. / DEVELOPMENT ROADMAP`
 
 ```yaml
 engineering:
-  primary: Embedded Systems
-  specialization: Instrumentation
-  architecture:
+  focus:
+    - Embedded Systems
+    - Instrumentation
+    - Signal Processing
+
+hardware:
+  platforms:
     - PIC
     - dsPIC
     - ESP32
     - Arduino
     - Raspberry Pi
 
-instrumentation:
-  - Sensors
-  - Measurement Systems
-  - Signal Acquisition
-  - Signal Conditioning
-  - Monitoring
-  - Automation
-
-research:
-  field: Artificial Intelligence
-  application:
-    - Intelligent Systems
-    - Engineering Applications
-    - Data Analysis
-
-development:
+software:
   languages:
     - C
     - Python
     - Lua
-  web:
+  technologies:
     - HTML
     - CSS
-  automation:
-    - Bash
-    - Fish
+    - JavaScript
 
-philosophy: "Understand the hardware. Master the software."
+research:
+  interests:
+    - Artificial Intelligence
+    - IoT
+    - Intelligent Systems
+    - Data Analysis
 ```
-## `07. / CONNECT`
+
+## `08. / CONNECT`
 
 <div align="center">
 
-**Engineering is where hardware meets imagination.**
+**Understand the hardware. Master the software.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/MarcosBernardC)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-00D9A6?style=for-the-badge&logo=googlechrome)](https://marcosbernardc.github.io/portafolio2026/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00D9A6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marcosbernardc.github.io/portafolio2026/)
 
 ---
 
 `[ SYSTEM ONLINE ]` · `ENGINEERED WITH CURIOSITY`
 
 <sub>Building, experimenting and learning one system at a time.</sub>
-
-</div>
-
----
-
-## `08. / INSTRUMENTATION LAB`
-
-### Digital Oscilloscope
-
-An interactive digital oscilloscope simulator built with vanilla JavaScript and HTML Canvas.
-
-- Signal generator: sine, square, triangle and sawtooth.
-- Adjustable frequency and amplitude.
-- Independent timebase control.
-- Edge trigger with configurable level and slope.
-- Auto, Normal and Free Run modes.
-
-[**↗ Explore the Oscilloscope Module**](web/index.html)
-
-<sub>HTML · CSS · JavaScript · Canvas API</sub>
 
 </div>
