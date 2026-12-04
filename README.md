@@ -6,7 +6,7 @@
 
 *Engineering ideas into intelligent systems.*
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-00D9A6?style=for-the-badge&logo=googlechrome&logoColor=white)](TU_URL_GITHUB_PAGES)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-00D9A6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marcosbernardc.github.io/portafolio2026/)
 [![GitHub](https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github)](https://github.com/MarcosBernardC)
 
 </div>
