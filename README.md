@@ -1,15 +1,11 @@
-&#x20;\<h1 align="center">Hi 👋, I'm Bernard\</h1>
-\<h3 align="center">ELECTRONIC ENGINEER · EMBEDDED SYSTEMS · INSTRUMENTATION\</h3>
+<h1 align="center">Hi 👋, I'm Bernard</h1>
 
-\<p align="center">
-&#x20; \<a href="[https://marcosbernardc.github.io/portafolio2026/](https://marcosbernardc.github.io/portafolio2026/)">
-&#x20;   \<img src="[https://img.shields.io/badge/PORTFOLIO-00D9A6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-00D9A6?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/MarcosBernardC](https://github.com/MarcosBernardC)">
-&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=MarcosBernardC&style=for-the-badge&color=00D9A6](https://komarev.com/ghpvc/?username=MarcosBernardC\&style=for-the-badge\&color=00D9A6)" />
-\</p>
+<p align="center">
+  <a href="https://github.com/MarcosBernardC">
+    <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=MarcosBernardC&style=for-the-badge&color=00D9A6" />
+</p>
 
 ---
 
@@ -25,20 +21,12 @@ Electronic Engineer focused on embedded systems, microcontrollers, instrumentati
 
 ### 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=MarcosBernardC&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=MarcosBernardC\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img width="49%" src="[https://streak-stats.demolab.com?user=MarcosBernardC&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=MarcosBernardC\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MarcosBernardC&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=MarcosBernardC\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-### 🏆 GitHub Trophies
-
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=MarcosBernardC&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4](https://github-profile-trophy.vercel.app/?username=MarcosBernardC\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4)" />
-\</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards.dark.svg" />
+    <img src="./assets/cards.light.svg" alt="GitHub Analytics" width="100%" />
+  </picture>
+</p>
 
 ### 🛠️ Languages & Tools
 
