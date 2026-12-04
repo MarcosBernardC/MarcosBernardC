@@ -1,10 +1,14 @@
-<h1 align="center">Hi 👋, I'm Bernard</h1>
+# Hi 👋, I'm Bernard
+
+<h3 align="center">ELECTRONIC ENGINEER · EMBEDDED SYSTEMS · INSTRUMENTATION</h3>
 
 <p align="center">
   <a href="https://github.com/MarcosBernardC">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=MarcosBernardC&style=for-the-badge&color=00D9A6" />
+  <a href="https://marcosbernardc.github.io/portafolio2026/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-00D9A6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
 </p>
 
 ---
@@ -19,30 +23,11 @@ Electronic Engineer focused on embedded systems, microcontrollers, instrumentati
 - 💻 C, Python, Lua and JavaScript.
 - 🐧 Arch Linux · Hyprland · Neovim.
 
-### 📊 GitHub Analytics
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards.dark.svg" />
-    <img src="./assets/cards.light.svg" alt="GitHub Analytics" width="100%" />
-  </picture>
-</p>
-
 ### 🛠️ Languages & Tools
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,python,lua,js,html,css,linux,git,github,vscode](https://skillicons.dev/icons?i=c,python,lua,js,html,css,linux,git,github,vscode)" />
-\</p>
-
-### 📈 Contribution Activity
-
-\<p align="center">
-&#x20; \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=MarcosBernardC&theme=tokyo-night&hide_border=true&radius=10](https://github-readme-activity-graph.vercel.app/graph?username=MarcosBernardC\&theme=tokyo-night\&hide_border=true\&radius=10)" />
-\</p>
-
-### 🏙️ Contribution City
-
-\<p align="center">   \<img width="100%" src="./profile-3d-contrib/profile-green-animate.svg" alt="3D GitHub Contribution City" /> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,python,lua,js,html,css,linux,git,github,vscode&theme=dark" />
+</p>
 
 ### 🔬 Featured Project
 
@@ -50,12 +35,12 @@ Electronic Engineer focused on embedded systems, microcontrollers, instrumentati
 
 Interactive oscilloscope simulator built with JavaScript and HTML Canvas.
 
-
+[View source code](https://github.com/MarcosBernardC/MarcosBernardC/tree/main/web)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Understand the hardware. Master the software.\</b>
-&#x20; \<br/>
-&#x20; \<sub>Engineered with curiosity · Always building.\</sub>
-\</p>
+<p align="center">
+  <b>Understand the hardware. Master the software.</b>
+  <br/>
+  <sub>Engineered with curiosity · Always building.</sub>
+</p>
