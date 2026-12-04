@@ -2,12 +2,12 @@
 
 # `MarcosBernardC`
 
-### ELECTRONIC ENGINEER | EMBEDDED SYSTEMS | IoT
+### ELECTRONIC ENGINEER | EMBEDDED SYSTEMS | INSTRUMENTATION
 
 **Engineering hardware. Building software. Exploring intelligence.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-MarcosBernardC-181717?style=for-the-badge&logo=github)](https://github.com/MarcosBernardC)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00D9A6?style=for-the-badge&logo=googlechrome&logoColor=white)](TU_URL_GITHUB_PAGES)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00D9A6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://marcosbernardc.github.io/portafolio2026/)
 
 </div>
 
@@ -17,29 +17,32 @@
 ┌──[ MARCOS@ENGINEERING-LAB ]
 │
 ├── DISCIPLINE    Electronic Engineering
-├── SPECIALTY     Embedded Systems & Microcontrollers
+├── SPECIALTY     Embedded Systems & Instrumentation
 ├── MAIN LANGUAGE C
 ├── HARDWARE      PIC / dsPIC / ESP32
-├── RESEARCH      AI applied to Agriculture
+├── FOCUS         Sensors / Measurement / Automation
+├── INTEREST      AI / Intelligent Systems
 ├── ENVIRONMENT   Arch Linux / Hyprland
 └── EDITOR        Neovim
 ```
 
 ## `01. / ABOUT ME`
 
-Electronic Engineer passionate about hardware, low-level programming, intelligent systems and technology development.
+Electronic Engineer passionate about hardware, low-level programming, instrumentation and intelligent systems.
 
 My main focus is embedded systems and microcontroller programming, particularly Microchip PIC and dsPIC architectures using C.
 
-I'm also interested in combining electronics, IoT and Artificial Intelligence to develop practical solutions for real-world problems.
+I'm interested in developing solutions that connect electronics, software and physical-world data acquisition through sensors, measurement systems and automation.
 
 **Areas of interest:**
 
 - Embedded systems and firmware development.
 - Microcontroller programming and electronics.
-- IoT architectures and sensor instrumentation.
+- Instrumentation, sensors and measurement systems.
+- Signal acquisition and conditioning.
 - PCB design and automation.
-- Artificial Intelligence applied to agricultural diagnostics.
+- IoT architectures and intelligent monitoring systems.
+- Artificial Intelligence and its applications in engineering.
 - Linux environments and developer tooling.
 
 ## `02. / PROGRAMMING LANGUAGES`
@@ -70,23 +73,26 @@ I'm also interested in combining electronics, IoT and Artificial Intelligence to
 ![XC8](https://img.shields.io/badge/Compiler-XC8-005A9C?style=flat-square)
 ![XC16](https://img.shields.io/badge/Compiler-XC16-005A9C?style=flat-square)
 
-**ENGINEERING**
+**ENGINEERING & INSTRUMENTATION**
 
 - Embedded firmware development.
-- Sensors and instrumentation.
+- Sensors and measurement systems.
+- Signal acquisition and conditioning.
+- Electronic instrumentation.
 - Electronics and PCB development.
 - Automation and IoT systems.
 
 ## `04. / ARTIFICIAL INTELLIGENCE`
 
-Exploring the intersection between Artificial Intelligence, electronics and agriculture.
+Exploring the intersection between Artificial Intelligence, electronics and intelligent engineering systems.
 
-**Research interests:**
+**INTERESTS**
 
-- Intelligent agricultural diagnostics.
-- AI-assisted crop monitoring.
+- AI-assisted engineering solutions.
+- Intelligent monitoring and data analysis.
 - Sensor-based data acquisition.
-- Smart agriculture and IoT integration.
+- Machine learning applications.
+- Integration of AI with embedded and IoT systems.
 
 **AI TOOLS**
 
@@ -121,6 +127,7 @@ My development environment is built around customization, efficiency and open-so
 ```yaml
 engineering:
   primary: Embedded Systems
+  specialization: Instrumentation
   architecture:
     - PIC
     - dsPIC
@@ -128,9 +135,20 @@ engineering:
     - Arduino
     - Raspberry Pi
 
+instrumentation:
+  - Sensors
+  - Measurement Systems
+  - Signal Acquisition
+  - Signal Conditioning
+  - Monitoring
+  - Automation
+
 research:
   field: Artificial Intelligence
-  application: Agriculture
+  application:
+    - Intelligent Systems
+    - Engineering Applications
+    - Data Analysis
 
 development:
   languages:
@@ -147,17 +165,7 @@ development:
 philosophy: "Understand the hardware. Master the software."
 ```
 
-## `07. / GITHUB STATISTICS`
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MarcosBernardC&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MarcosBernardC&layout=compact&theme=transparent&hide_border=true)
-
-</div>
-
-## `08. / CONNECT`
+## `07. / CONNECT`
 
 <div align="center">
 
