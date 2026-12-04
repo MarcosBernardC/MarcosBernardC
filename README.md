@@ -164,7 +164,6 @@ development:
 
 philosophy: "Understand the hardware. Master the software."
 ```
-
 ## `07. / CONNECT`
 
 <div align="center">
@@ -179,5 +178,25 @@ philosophy: "Understand the hardware. Master the software."
 `[ SYSTEM ONLINE ]` · `ENGINEERED WITH CURIOSITY`
 
 <sub>Building, experimenting and learning one system at a time.</sub>
+
+</div>
+
+---
+
+## `08. / INSTRUMENTATION LAB`
+
+### Digital Oscilloscope
+
+An interactive digital oscilloscope simulator built with vanilla JavaScript and HTML Canvas.
+
+- Signal generator: sine, square, triangle and sawtooth.
+- Adjustable frequency and amplitude.
+- Independent timebase control.
+- Edge trigger with configurable level and slope.
+- Auto, Normal and Free Run modes.
+
+[**↗ Explore the Oscilloscope Module**](web/index.html)
+
+<sub>HTML · CSS · JavaScript · Canvas API</sub>
 
 </div>
