@@ -26,16 +26,8 @@ Electronic Engineer focused on embedded systems, microcontrollers, instrumentati
 ### 🛠️ Languages & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,lua,js,html,css,linux,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=linux,git,github,neovim,lua,python,c,js,html,css&theme=dark" />
 </p>
-
-### 🔬 Featured Project
-
-**Digital Oscilloscope**
-
-Interactive oscilloscope simulator built with JavaScript and HTML Canvas.
-
-[View source code](https://github.com/MarcosBernardC/MarcosBernardC/tree/main/web)
 
 ---
 
