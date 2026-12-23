@@ -8,14 +8,14 @@
 
 ### ⚡ About Me
 
-Electronic Engineer evolving towards software development, with a strong foundation in electronics, embedded systems and instrumentation.
+Electronic Engineer with a growing focus on software development and a strong foundation in electronics, embedded systems and instrumentation.
 
 I enjoy building software, exploring intelligent systems and connecting the physical and digital worlds.
 
 - 💻 **Software:** Python, JavaScript, C and Lua.
 - 🔌 **Embedded Systems:** PIC, dsPIC and ESP32.
 - 📡 **Electronics:** Instrumentation, sensors and signal acquisition.
-- 🤖 **Emerging Technologies:** Artificial Intelligence and IoT.
+- 🤖 **AI & IoT:** Intelligent and connected systems.
 - 🐧 **Environment:** Arch Linux, Hyprland and Neovim.
 
 ### 🛠️ Languages & Tools
